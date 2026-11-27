@@ -2,7 +2,7 @@
 <div align="center">
 
   <a href="https://github.com/qvarkcode">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=32&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=COOPER+%2F%2F+qvarkc0de;C%2B%2B+%2F+WEB" alt="Divyansh — C++ and software development" />
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=32&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Divaynsh+%2F%2F+qvarkc0de;C%2B%2B+%2F+WEB" alt="Divyansh — C++ and software development" />
   </a>
 
   <samp>Computer Science Engineering · Year 2</samp>
