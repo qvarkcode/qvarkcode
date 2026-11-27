@@ -15,16 +15,16 @@
 
 ### Selected work
 
-#### [ChronoPath](https://github.com/qvrkcode/ChronoPath)
+#### [ChronoPath](https://github.com/qvarkcode/ChronoPath)
 
 A C++17 temporal pathfinding engine for earliest-arrival routing across time-dependent public-transit networks. Supports GTFS data, walking transfers, and live ASCII visualization.
 
 `C++17` &nbsp; `Graph algorithms` &nbsp; `Dijkstra` &nbsp; `GTFS`
 
 <p align="center">
-  <a href="https://github.com/qvrkcode/ChronoPath"><code>ChronoPath</code></a>
+  <a href="https://github.com/qvarkcode/ChronoPath"><code>ChronoPath</code></a>
   &nbsp;·&nbsp;
   <a href="https://dvynsh.vercel.app"><code>Portfolio</code></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/qvrkcode?tab=repositories"><code>Repositories</code></a>
+  <a href="https://github.com/qvarkcode?tab=repositories"><code>Repositories</code></a>
 </p>
